@@ -11,7 +11,7 @@
 
 	<groupId>org.janelia.saalfeldlab</groupId>
 	<artifactId>n5-factory-spi</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>0.1.0-alpha-SNAPSHOT</version>
 
 	<name>N5-Factory-SPI</name>
 	<description>Interfaces for N5Factory backend providers</description>
@@ -91,7 +91,7 @@
 		<!-- NB: Deploy releases to the SciJava Maven repository. -->
 		<releaseProfiles>sign,deploy-to-scijava</releaseProfiles>
 
-		<n5.version>4.0.4-SNAPSHOT</n5.version>
+		<n5.version>4.0.4-alpha</n5.version>
 		<!-- NB: keep in sync with n5-aws-s3 and n5-google-cloud -->
 		<aws-sdk-s3.version>2.30.10</aws-sdk-s3.version>
 		<google-cloud-storage.version>2.70.0</google-cloud-storage.version>
